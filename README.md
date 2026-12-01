@@ -5,6 +5,7 @@
 
 
 [![Profile Views](https://komarev.com/ghpvc/?username=mariyasf&label=Profile%20views&color=6366f1&style=flat-square)](https://github.com/mariyasf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mariyasf.netlify.app-0ea5e9?style=flat-square&logo=netlify&logoColor=white)](https://mariyasf.netlify.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-mariyasf-181717?style=flat-square&logo=github)](https://github.com/mariyasf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mariyasf/)
 [![Email](https://img.shields.io/badge/Email-Reach%20out-EA4335?style=flat-square&logo=gmail)](mailto:mariasultanafahmida@gmail.com)
@@ -26,6 +27,8 @@
 I build **SaaS applications** end-to-end — React/Next.js frontends, NestJS/Express backends with GraphQL and REST APIs, and databases (MySQL, MongoDB, SQLite, Firebase).  
 I manage **Linux servers**, deploy on **ExonHost KVM**, and use Docker, Nginx, and GitHub Actions for CI/CD.  
 Passionate about building robust, scalable products from idea to deployment.
+
+🌐 **Portfolio:** [mariyasf.netlify.app](https://mariyasf.netlify.app/)
 
 
 
@@ -139,6 +142,6 @@ DaisyUI &nbsp;
 
 <div align="center">
 
-**Thanks for visiting** · [GitHub](https://github.com/mariyasf) · [LinkedIn](https://www.linkedin.com/in/mariyasf/) · [Email](mailto:mariasultanafahmida@gmail.com)
+**Thanks for visiting** · [Portfolio](https://mariyasf.netlify.app/) · [GitHub](https://github.com/mariyasf) · [LinkedIn](https://www.linkedin.com/in/mariyasf/) · [Email](mailto:mariasultanafahmida@gmail.com)
 
 </div>
