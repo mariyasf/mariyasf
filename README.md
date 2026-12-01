@@ -1,14 +1,32 @@
-<h1 align="center">Hi 👋, I'm Mariya Sultana</h1>
+<p align="center">
+  <img src="./assets/hero_banner.png" alt="Mariya Sultana portfolio banner" width="100%"/>
+</p>
+
+<h1 align="center">
+  <img src="./assets/favicon.png" width="36" height="36" alt=""/>
+  Hi, I'm Mariya Sultana
+</h1>
+
 <div align="center">
 
-**A passionate Software Engineer** · Bangladesh 🇧🇩
+<img src="./assets/profile.png" width="140" height="140" alt="Mariya Sultana"/>
 
+<br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=mariyasf&label=Profile%20views&color=6366f1&style=flat-square)](https://github.com/mariyasf)
-[![Portfolio](https://img.shields.io/badge/Portfolio-mariyasf.netlify.app-0ea5e9?style=flat-square&logo=netlify&logoColor=white)](https://mariyasf.netlify.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-mariyasf-181717?style=flat-square&logo=github)](https://github.com/mariyasf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mariyasf/)
-[![Email](https://img.shields.io/badge/Email-Reach%20out-EA4335?style=flat-square&logo=gmail)](mailto:mariasultanafahmida@gmail.com)
+**Team Lead · Software Engineer** · mPair Technologies Ltd.  
+Bangladesh 🇧🇩
+
+<br/>
+
+I build products that ship end to end — React/Next.js, NestJS, GraphQL & REST, from idea to deploy.
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-mariyasf.netlify.app-c36386?style=flat-square&logo=netlify&logoColor=white)](https://mariyasf.netlify.app/)
+[![GitHub](https://img.shields.io/badge/GitHub-mariyasf-0f0007?style=flat-square&logo=github)](https://github.com/mariyasf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-9f4063?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/mariyasf/)
+[![Email](https://img.shields.io/badge/Email-Reach%20out-c36386?style=flat-square&logo=gmail&logoColor=white)](mailto:mariasultanafahmida@gmail.com)
+[![Profile Views](https://komarev.com/ghpvc/?username=mariyasf&label=Profile%20views&color=651b39&style=flat-square)](https://github.com/mariyasf)
 
 </div>
 
@@ -22,7 +40,7 @@
 
 ### 👋 About Me
 
-**Software Engineer**, mPair Technologies Ltd.
+**Team Lead · Software Engineer**, mPair Technologies Ltd.
 
 I build **SaaS applications** end-to-end — React/Next.js frontends, NestJS/Express backends with GraphQL and REST APIs, and databases (MySQL, MongoDB, SQLite, Firebase).  
 I manage **Linux servers**, deploy on **ExonHost KVM**, and use Docker, Nginx, and GitHub Actions for CI/CD.  
@@ -30,12 +48,10 @@ Passionate about building robust, scalable products from idea to deployment.
 
 🌐 **Portfolio:** [mariyasf.netlify.app](https://mariyasf.netlify.app/)
 
-
-
 </td>
-<td width="35%">
+<td width="35%" align="center">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="Coding"/>
+<img src="./assets/profile.png" width="220" alt="Mariya Sultana"/>
 
 </td>
 </tr>
@@ -125,6 +141,7 @@ DaisyUI &nbsp;
 **3D contribution**
 
 ![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=mariyasf&theme=tokyo-night)
+
 </div> -->
 
 ---
@@ -136,7 +153,6 @@ DaisyUI &nbsp;
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mariyasf/mariyasf/output/pacman-contribution-graph.svg">
   <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/mariyasf/mariyasf/output/pacman-contribution-graph.svg" width="100%"/>
 </picture>
-
 
 ---
 
