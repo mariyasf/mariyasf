@@ -9,10 +9,6 @@
 
 <div align="center">
 
-<img src="./assets/profile.png" width="140" height="140" alt="Mariya Sultana"/>
-
-<br/>
-
 **Team Lead · Software Engineer** · mPair Technologies Ltd.  
 Bangladesh 🇧🇩
 
@@ -51,7 +47,7 @@ Passionate about building robust, scalable products from idea to deployment.
 </td>
 <td width="35%" align="center">
 
-<img src="./assets/profile.png" width="220" alt="Mariya Sultana"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="280" alt="Coding"/>
 
 </td>
 </tr>
